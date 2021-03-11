@@ -1,1 +1,42 @@
 # Meeting Minute-02
+
+Minutes For Tuition Media Project
+
+
+**Date**		: 6 March, 2021<br><br>
+**Location**	        : Online platform zoom<br><br>
+**Attendees**	        : <br>
+1.Ikramul Islam Emon (EI)<br>
+2.Sohanur Rahman (SR)<br>
+3.Saifi Alam Nirjhor (SN)<br>
+4.Anayet Ullah (AU)<br>
+5. Shakil Hossain (SH)<br>
+
+
+**Start Time**	: 9.30pm<br>
+**End Time**	: 10.10pm<br>
+
+**Decisions**
+
+* We will use LaTex for SRS.
+* We will use Overleaf for LaTex.
+* We will use the template provided by Musfique sir.
+* We will work individually on assigned tasks and after completing we will merge our assigned tasks.
+
+
+**Actions**
+ 
+We have to perform following actions:
+
+1. Distribute tasks.
+2. Make SRS.
+3. Take feedback from others.
+4. After taking feedbacks from others and making necessary updates, add it in the overleaf file.
+
+Action	Allocated team member(s)	deadline
+Action-1	EI	08/03/2021
+Action-2( 1.1,1.2,1.3)	EI	08/03/2021
+Action-2( 1.4,1.5,2.1)	SN	08/03/2021
+Action-2( 2.2,2.3,2.4)	SR	08/03/2021
+Action-2(2.5,3.1,3.2)	AU, SH	08/03/2021
+
