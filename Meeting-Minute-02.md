@@ -1,11 +1,11 @@
 # Meeting Minute-02
 
-Minutes For Tuition Media Project
+### Minutes For Tuition Media Project<br><br>
 
 
 **Date**		: 6 March, 2021<br><br>
 **Location**	        : Online platform zoom<br><br>
-**Attendees**	        : <br>
+### **Attendees**	        : <br>
 1.Ikramul Islam Emon (EI)<br>
 2.Sohanur Rahman (SR)<br>
 3.Saifi Alam Nirjhor (SN)<br>
@@ -16,7 +16,7 @@ Minutes For Tuition Media Project
 **Start Time**	: 9.30pm<br>
 **End Time**	: 10.10pm<br>
 
-**Decisions**
+### **Decisions**
 
 * We will use LaTex for SRS.
 * We will use Overleaf for LaTex.
@@ -24,19 +24,19 @@ Minutes For Tuition Media Project
 * We will work individually on assigned tasks and after completing we will merge our assigned tasks.
 
 
-**Actions**
+### **Actions**
  
 We have to perform following actions:
 
 1. Distribute tasks.
 2. Make SRS.
 3. Take feedback from others.
-4. After taking feedbacks from others and making necessary updates, add it in the overleaf file.
+4. After taking feedbacks from others and making necessary updates, add it in the overleaf file.<br><br>
 
-Action	Allocated team member(s)	deadline
-Action-1	EI	08/03/2021
-Action-2( 1.1,1.2,1.3)	EI	08/03/2021
-Action-2( 1.4,1.5,2.1)	SN	08/03/2021
-Action-2( 2.2,2.3,2.4)	SR	08/03/2021
-Action-2(2.5,3.1,3.2)	AU, SH	08/03/2021
-
+| __Action__             | __Allocated Team Members__ | __Deadlines__  |
+|------------------------|----------------------------|----------------|
+| Action-1               | EI                         | 02/03/2021     |
+| Action-2(1.1,1.2,1.3)  | EI                         | 02/03/2021     |
+| Action-2(1.4,1.5,2.1)  | SN                         | 02/03/2021     |
+| Action-2(2.2,2.3,2.4)  | SR                         | 02/03/2021     |
+|Action-5(2.5,3.1,3.2)   | AU,SH                      | 02/03/2021     |
