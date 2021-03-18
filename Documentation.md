@@ -6,26 +6,29 @@ As a developer, our main aim is to write the best code we possibly can. We want 
 ### Different Documentation tools :
 
 There are different documentation tools for defferent programming languages such as,
-1.   **Doxygen** (C, C++, C♯, D, Fortran, IDL, Java, Objective-C, Perl, PHP, Python, Tcl, and VHDL).
-2.   **GhostDoc **(C#, Visual Basic, C++/CLI, JavaScript).
-3.  ** Javadoc  (Java).**
-4.   **Docurium (Ruby).**
+1.   Doxygen (C, C++, C♯, D, Fortran, IDL, Java, Objective-C, Perl, PHP, Python, Tcl, and VHDL).
+2.   GhostDoc (C#, Visual Basic, C++/CLI, JavaScript).
+3.   **Javadoc  (Java)**
+4.   Docurium (Ruby).
 We are working with **Java**. So we are going to choose between **Doxygen** and **Javadoc.**
 
 **Comparison between Doxygen and Javadoc :**
 
 ### Advantages of **doxygen:**
-1.	Supports the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing, additional tag support such as @todo on a separate page.
-2.	Visualizes the relations between the various elements with the help of dependency graphs, inheritance diagrams and collaboration diagrams.
-3.	Have consistency in source code documentation.
-4.	Generate code structure using the undocumented source files.
-5.	The documentation is extracted directly from the sources.
-6.	It can be applyed to GiHub/GitLab/Bitbucket .
+1.     Supports the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing, additional tag 
+       support such as @todo on a separate page.
+2.     Visualizes the relations between the various elements with the help of dependency graphs, inheritance diagrams and collaboration diagrams.
+3.     Have consistency in source code documentation.
+4.     Generate code structure using the undocumented source files.
+5.     The documentation is extracted directly from the sources.
+6.     It can be applyed to GiHub/GitLab/Bitbucket .
 
 ### Disadvantages of doxygen:
 1.	It’s difficult to setup but extremely usefull if the setup is successful.
 2.	The HTML is not organized as well by default as JavaDoc’s.
-3.	Inline classes and static members may need special flags to be included in documentation, and if user wants to generate a PDF he/she may has to deal with hassles of their distribution of Linux not having the needed pdflatex command (e.g. Ubuntu/Mint have had problems recently) so if he/she just apt-get install it and run , may get a screen full of errors even with a simple program.
+3.	Inline classes and static members may need special flags to be included in documentation, and if user wants to generate a PDF he/she may has to 
+        deal with hassles of their distribution of Linux not having the needed pdflatex command (e.g. Ubuntu/Mint have had problems recently) so if 
+        he/she just apt-get install it and run , may get a screen full of errors even with a simple program.
 4.	When installing the API, Doxygen setup is very difficult.
 
 
