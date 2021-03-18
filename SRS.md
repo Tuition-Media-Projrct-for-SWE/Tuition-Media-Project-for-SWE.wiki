@@ -1,3 +1,50 @@
+# Software Requirement Specification(SRS)
+
+# Contents
+
+### [1 Introduction](#Introduction) 
+
+* 1.1 Purpose
+* 1.2 Intended Audience  
+* 1.3 Intended Use  
+* 1.4 Product Scope
+* 1.5 Risk Definition
+
+### [2 Overall Description](#Overall-Description)
+ 
+* 2.1 User Classes and Characteristics  
+* 2.2 User Needs  
+* 2.3 Operating Environment
+    * 2.4.1 Server Side  
+    * 2.4.2 User Side 
+* 2.4 Constraints  
+    * 2.4.1 Server Constraints  
+    * 2.4.2 User Constraints  
+* 2.5 Assumptions  
+
+### [3 Requirements](#Requirements)  
+
+* 3.1 Functional Requirements
+    * 3.1.1 Functional Requirement of Student/Guardian 
+    * 3.1.2 Functional Requirement of Tutor 
+* 3.2 Non Functional Requirements
+    * 3.2.1 Performance Requirements
+    * 3.2.2 Safety Requirements
+    * 3.2.3 Security Requirements 
+    * 3.2.4 Software Quality Attributes
+
+# Chapter 1
+
+## Introduction
+
+### 1.1 Purpose
+
+The purpose of this Project is to provide an online platform for both teacher guardian so that they can communicate find tutor tuitions here. Its motto is to provide the best tutors to the honorable guardians and deliver the perfect tuitions to the much-needed tutors. It believes in quality rather than quantity. There are various levels tutors are available here. Guardian can find their desired teacher for their child through this.
+
+### 1.2 Intended Audience
+Intended audience is defined as the group of people for which a service or product is designed. This project is a prototype for the Tuition Media System.<br>This project is design for:
+
+
 Product scope of Tuition Media app (1.4)
 
 Description :Tuition media app is for students and teachers. It will be vastly beneficial for both teachers and students. It is a software for getting tuition without any difficulty by making the communication between teachers and students easier.
@@ -13,7 +60,7 @@ Benefits/Objectives : The benefits are –
 
 Corporate goals :
 1.	Become the most popular website/app for teachers and students in 5 years.
-2.	Gather at least 60 percent of student–––ts and teachers in a short time.
+2.	Gather at least 60 percent of students and teachers in a short time.
 3.	Solve unemployment problem and boost the economy.
 4.	Become the largest education platform.
 
