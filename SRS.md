@@ -102,6 +102,58 @@ The benefits are –
 **User Characteristics :** <br>
 The software will have all the necessary functionalities. The user must understand the Basic English and computer relations and able to give required information and make queries. Both teacher and student must provide valid information. 
 
+# Chapter 3
+
+### Requirements 
+
+### 3.1 Functional Requirements
+  
+**There will be two types of users in the project such as,** <br>
+*1.Student/Guardian* <br>
+*2.Tutor* <br>
+
+**3.1.1 Functional Requirement of Student/Guardian** <br>
+
+**Functional Requirements of Student/Guardian :** <br>
+*1.Allow the student/guardian to register by entering the following:* <br>
+*●Name* <br>
+*●Location* <br>
+*●Email* <br>
+*●Contact Number etc.* <br>
+*2.Authenticate the student by sending an email to the given email address or by sending a text message on the contact number.* <br>
+*3.Allow the registered student/guardian to Login.* <br>
+*4.Students or guardians are able to search the tutors by providing the following:* <br>
+*●Subject* <br>
+*●Qualification* <br>
+*●Gender* <br>
+*●Location* <br>
+*●Institutions/Organizations* <br>
+*●Private tuition/ Batch tuition* <br>
+*5.Display the List of tutors according to the search criteria given by the student/guardian.* <br>
+*6.Students/Guardian can see the tutor's location in Google Map.* <br>
+*7.Allow the student/guardian to send a request to hire a tutor.* <br>
+*8.Students/Guardian can rate, comment and give reviews to the Tutor for his/her services.* <br>
+
+**3.1.2 Functional Requirement of Tutor** <br>
+
+*1.Allow the tutor to register by entering the following:* <br>
+*●Name* <br>
+*●Qualification* <br>
+*●Experience* <br>
+*●Location* <br>
+*●Batch details* <br>
+*●Subject* <br>
+*●Contact Number etc.* <br>
+*2.Authenticate the tutor by sending an email to the given email address or by sending a text message on the contact number.* <br>
+*3.Allow the registered tutor to Login to the system.* <br>
+*4.Tutor has access of the software to edit his/her Profile* <br>
+*5.Tutor can see the students/guardian location in Google Map* <br>
+*6.Allow the tutor to accept/ reject requests from the students.* <br>
+*7.Allow the tutor to talk about the payment with the students.* <br>
+
+
+
+
 
 
 
