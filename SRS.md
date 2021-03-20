@@ -101,6 +101,13 @@ The benefits are –
 
 **User Characteristics :** <br>
 The software will have all the necessary functionalities. The user must understand the Basic English and computer relations and able to give required information and make queries. Both teacher and student must provide valid information. 
+### 2.5 Assumptions
+It is assumed that
+1.	Every users has a smart device.<br>
+2.	Every users has net connection.<br>
+3.	Students and parents are familiar with the application find themselves easier to look for tutor.<br>
+4.	Teachers is familiar with the application update their profile.<br>
+
 
 # Chapter 3
 
@@ -150,6 +157,34 @@ The software will have all the necessary functionalities. The user must understa
 *5.Tutor can see the students/guardian location in Google Map* <br>
 *6.Allow the tutor to accept/ reject requests from the students.* <br>
 *7.Allow the tutor to talk about the payment with the students.* <br>
+
+### 3.2  Non-functional Requirements
+
+**3.2.1 Performance Requirements:**
+1. The database shall be able to accommodate a minimum of 2000 records of teachers.<br>
+2. The software shall support use of multiple users at a time.<br>
+3. The searching spread is fast.<br>
+There are no specific performance requirements that will affect development.
+
+**3.2.2 Safety Requirements:**
+1. Hiding the private information. 
+2. The database may get crashed at any certain time due to virus or operating system failure.<br>
+Therefore, it is required to take the database backup.
+
+**3.2.3 Security Requirements:**<br>
+Some of the factors that are identified to protect the software from accidental or malicious access, use, modification, destruction or disclosure.
+
+**3.2.4 Software Quality Attributes:**
+1. The Quality of the System is maintained in such a way so that it can be very user friendly to all the users.<br>
+2. The software quality attributes are assumed as under:<br>
+-Accurate and hence reliable<br>
+-Secured<br>
+-Fast speed<br>
+-Compatibility<br>
+
+
+
+ 
 
 
 
