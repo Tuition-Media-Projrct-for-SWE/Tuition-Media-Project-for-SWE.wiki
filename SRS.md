@@ -105,5 +105,3 @@ The software will have all the necessary functionalities. The user must understa
 
 
 
-
-
