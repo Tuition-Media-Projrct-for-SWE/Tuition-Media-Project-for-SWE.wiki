@@ -10,7 +10,7 @@
 ➢ Variables/Methods Declaration<br>
 ➢ Structure your code correctly<br>
 ➢ Provide global exception handling<br>
-➢ Keep it simple and Stupid<br>
+➢ Keep this simple and Stupid<br>
 
 ### 1.Naming conventions for local variables, global variables, constants and functions:
 Some of the naming conventions are given below:
